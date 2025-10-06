@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historia de Internet - De la Defensa a la Conexión Global</title>
+    <!-- Carga de Tailwind CSS para estilos modernos y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Mono&display=swap" rel="stylesheet">
+    <style>
+        /* Configuraciones personalizadas y fuentes */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Fondo muy claro */
+            color: #1f2937; /* Gris oscuro para el texto principal */
+            scroll-behavior: smooth; /* Desplazamiento suave para los enlaces del menú */
+        }
+        .header-sticky {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        .timeline-item {
+            border-left: 3px solid #10b981; /* Verde esmeralda para la línea de tiempo */
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background-color: #059669; /* Punto en la línea de tiempo */
+            border-radius: 50%;
+            border: 3px solid #f7f9fc; /* Fondo para que se destaque */
+        }
+        /* Estilo para código y términos técnicos */
+        code {
+            font-family: 'Space Mono', monospace;
+            background-color: #e5e7eb;
+            padding: 2px 4px;
+            border-radius: 4px;
+            color: #dc2626; /* Rojo para resaltar */
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- 1. Encabezado (Header) y Menú de Navegación Fijo -->
+    <header class="header-sticky bg-gray-900 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <h1 class="text-2xl font-extrabold text-white">Historia de Internet</h1>
+                <!-- Menú de Navegación -->
+                <nav class="hidden sm:flex space-x-4">
+                    <a href="#inicio" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150">Inicio</a>
+                    <a href="#historia" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150">Historia/Contexto</a>
+                    <a href="#aplicaciones" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150">Aplicaciones</a>
+                    <a href="#conclusion" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150">Conclusión</a>
+                    <a href="#recursos" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150">Recursos</a>
+                </nav>
+                <!-- Menú para móvil (Opcional, pero recomendado para responsive) -->
+                <!-- ... Aquí iría un botón de menú hamburguesa para pantallas pequeñas ... -->
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+        <!-- 2. Sección de Inicio -->
+        <section id="inicio" class="text-center py-20 bg-white rounded-xl shadow-lg mb-12">
+            <h2 class="text-5xl font-extrabold text-gray-800 mb-4">De la Defensa a la Conexión Global</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-6">Internet no es un invento singular, sino el resultado de décadas de investigación en redes distribuidas. Su origen radica en la necesidad de comunicaciones resilientes en el contexto de la Guerra Fría.</p>
+            <div class="max-w-md mx-auto rounded-lg overflow-hidden shadow-xl">
+                <!-- Imagen representativa -->
+                <img src="https://placehold.co/800x400/10b981/ffffff?text=Mapa+Simbolico+de+ARPANET" alt="Representación simbólica del mapa de ARPANET" class="w-full h-auto">
+            </div>
+            <p class="mt-8 text-lg text-gray-700">Explora la cronología que cambió la civilización humana.</p>
+        </section>
+
+        <!-- 3. Sección de Historia o Contexto -->
+        <section id="historia" class="py-12">
+            <h2 class="text-4xl font-bold text-gray-800 mb-10 border-b-4 border-emerald-500 pb-2">Historia y Contexto: La Evolución de la Red</h2>
+
+            <!-- Contenedor de la Línea de Tiempo -->
+            <div class="space-y-8">
+                <!-- Hito 1: Orígenes Militares -->
+                <div class="timeline-item bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <span class="text-sm font-bold text-emerald-600 block mb-1">1957 - 1969</span>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">ARPANET y la Conmutación de Paquetes</h3>
+                    <p class="text-gray-700">Tras el lanzamiento del Sputnik por la URSS, EE. UU. crea la **ARPA** (Agencia de Proyectos de Investigación Avanzada). El concepto clave fue la **conmutación de paquetes** (Paul Baran), una técnica para dividir la información en bloques pequeños y enviarlos por múltiples rutas, garantizando la resiliencia. El primer enlace de **ARPANET** se establece en 1969 entre la UCLA y el SRI.</p>
+                </div>
+
+                <!-- Hito 2: El Protocolo Universal -->
+                <div class="timeline-item bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <span class="text-sm font-bold text-emerald-600 block mb-1">1974 - 1983</span>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">TCP/IP: El Lenguaje Común de Internet</h3>
+                    <p class="text-gray-700">Vint Cerf y Robert Kahn desarrollan el protocolo **TCP/IP** (Transmission Control Protocol/Internet Protocol). Este protocolo unificó todas las redes dispares, permitiendo que computadoras de diferentes fabricantes se comunicaran de forma efectiva. El 1 de enero de 1983, **TCP/IP** se convierte en el protocolo estándar de ARPANET, momento que muchos consideran el verdadero nacimiento de Internet.</p>
+                    <p class="mt-2 text-sm text-gray-500">Término técnico clave: <code>Protocol Stack</code> (Pila de Protocolos).</p>
+                </div>
+
+                <!-- Hito 3: La World Wide Web -->
+                <div class="timeline-item bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <span class="text-sm font-bold text-emerald-600 block mb-1">1989 - 1995</span>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-2">La WWW: Hipertexto y Tim Berners-Lee</h3>
+                    <p class="text-gray-700">En el CERN, **Tim Berners-Lee** inventa la **World Wide Web (WWW)**, basándose en el concepto de **hipertexto**. Sus tres pilares fueron: <code>HTML</code> (lenguaje de marcado), <code>HTTP</code> (protocolo de transferencia) y <code>URL</code> (dirección única). Al liberarse el código al dominio público en 1993, se desató la explosión comercial.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Sección de Aplicaciones o Uso Actual -->
+        <section id="aplicaciones" class="py-12">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-b-4 border-emerald-500 pb-2">Aplicaciones Actuales y la Era Digital</h2>
+
+            <!-- Cards de Aplicaciones -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Web 2.0 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-3">La Web 2.0 y el Contenido Social</h3>
+                    <p class="text-gray-700 mb-4">Cambio de modelo: de consumir información a generarla. Plataformas como Wikipedia (2001), Facebook (2004) y YouTube (2005) democratizaron la producción de contenido, redefiniendo la comunicación social y política.</p>
+                    <span class="inline-block bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Redes Sociales</span>
+                </div>
+
+                <!-- Card 2: IoT e IA -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-3">IoT e Inteligencia Artificial</h3>
+                    <p class="text-gray-700 mb-4">La próxima frontera. El **Internet de las Cosas (IoT)** conecta miles de millones de dispositivos, mientras que la **IA Generativa** (ej. ChatGPT) transforma cómo buscamos información y producimos contenido digital.</p>
+                    <span class="inline-block bg-pink-100 text-pink-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Próxima Frontera</span>
+                </div>
+
+                <!-- Card 3: Ciberseguridad y Privacidad -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-3">Ciberseguridad y Privacidad</h3>
+                    <p class="text-gray-700 mb-4">El reto moderno es la **seguridad de los datos**. El modelo de negocio basado en la vigilancia requiere regulaciones (como el GDPR) para proteger la información personal frente a ataques y el uso corporativo.</p>
+                    <span class="inline-block bg-red-100 text-red-800 text-xs font-medium px-2.5 py-0.5 rounded-full">Desafío Ético</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sección de Conclusión o Reflexión -->
+        <section id="conclusion" class="py-12 bg-gray-100 rounded-xl p-8 shadow-inner mt-12">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Conclusión y Reflexión Final</h2>
+            <p class="text-lg text-gray-700 mb-4">Internet es la infraestructura más compleja y transformadora que la humanidad ha creado. Este proyecto subraya que la tecnología en sí misma es neutral; su impacto depende de las estructuras sociales y políticas que la gobiernan.</p>
+            <blockquote class="border-l-4 border-emerald-500 pl-4 italic text-gray-600">
+                "La clave del futuro de Internet radica en cómo gestionaremos el equilibrio entre el acceso libre al conocimiento y la protección de la privacidad individual en la era de la IA."
+            </blockquote>
+        </section>
+
+        <!-- 6. Sección de Recursos o Referencias -->
+        <section id="recursos" class="py-12">
+            <h2 class="text-4xl font-bold text-gray-800 mb-8 border-b-4 border-emerald-500 pb-2">Recursos y Referencias</h2>
+            <ul class="list-disc pl-5 space-y-3 text-gray-700">
+                <li><a href="https://www.internetsociety.org/es/internet/history-internet/brief-history-internet/" target="_blank" class="text-blue-600 hover:underline">Una breve historia de Internet (Internet Society)</a></li>
+                <li><a href="https://home.cern/science/computing/birth-web" target="_blank" class="text-blue-600 hover:underline">The Birth of the Web (CERN)</a></li>
+                <li>Artículos sobre el protocolo TCP/IP de Vint Cerf y Robert Kahn.</li>
+                <li>Documentación de referencia sobre la tecnología <code>HTML</code> y <code>CSS</code>.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- 7. Pie de página (Footer) -->
+    <footer class="bg-gray-900 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center">
+            <p class="text-sm mb-1">Proyecto de Diseño Web: Historia de Internet</p>
+            <p class="text-sm">**Alumno:** [Su Nombre Completo] | **Curso y Año:** [Su Curso y Año]</p>
+            <p class="text-xs text-gray-400 mt-2">Contacto opcional: [Su Correo Electrónico]</p>
+        </div>
+    </footer>
+
+</body>
+</html>
